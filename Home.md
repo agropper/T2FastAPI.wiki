@@ -1,5 +1,5 @@
 Welcome to the T2FastAPI wiki!
 
-Some notes are at https://docs.google.com/document/d/17LnP-8Gs6KItrwkb7Njj6ndl1Lwe942704NWd9dTjY0/edit#
+Some implementation notes are available if you contact agropper@healthurl.com
 
 Please raise issues in this T2FastAPI repo
